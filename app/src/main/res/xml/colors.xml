@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="meli_yellow">#FFE600</color>
+    <color name="meli_yellow_dark">#E6CF00</color>
+    <color name="meli_blue">#3483FA</color>
+    <color name="meli_blue_dark">#2968C8</color>
+    <color name="meli_bg">#F5F5F5</color>
+    <color name="meli_card">#FFFFFF</color>
+    <color name="meli_border">#E0E0E0</color>
+    <color name="meli_text_primary">#1A1A1A</color>
+    <color name="meli_text_secondary">#666666</color>
+    <color name="meli_green">#00A650</color>
+    <color name="meli_red">#E53935</color>
+    <color name="meli_log_bg">#12161F</color>
+    <color name="meli_log_text">#E8EEF5</color>
+</resources>
